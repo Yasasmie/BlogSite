@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome to the Blog",
+    "content": "This is the first post.",
+    "category": "Technology",
+    "imageUrl": "/uploads/image-1765779426881-84180045.jpg",
+    "createdAt": "2025-12-15T06:13:45.948Z"
+  },
+  {
+    "id": 2,
+    "title": "blog 2",
+    "content": "emdm",
+    "category": "Lifestyle",
+    "imageUrl": "/uploads/image-1765779523497-80560054.jpg",
+    "createdAt": "2025-12-15T06:18:43.530Z"
+  },
+  {
+    "id": 3,
+    "title": "Blog 3",
+    "content": "Yasasmi Gunasinghe\r\n2005\r\ncs undergraduate",
+    "category": "Technology",
+    "imageUrl": "/uploads/image-1765947403315-333754048.png",
+    "createdAt": "2025-12-17T04:56:43.347Z"
+  },
+  {
+    "id": 4,
+    "title": "Blog 4",
+    "content": "bdhsbcvyuwsvdyvcs",
+    "category": "Lifestyle",
+    "imageUrl": "/uploads/image-1765949622507-9642740.png",
+    "createdAt": "2025-12-17T05:33:42.530Z"
+  },
+  {
+    "id": 5,
+    "title": "Blog5",
+    "content": "hfuurebg",
+    "category": "Technology",
+    "imageUrl": "/uploads/image-1765949774040-162760515.png",
+    "createdAt": "2025-12-17T05:36:14.090Z"
+  },
+  {
+    "id": 6,
+    "title": "Blog 6",
+    "content": "nrvgnerby",
+    "category": "Technology",
+    "imageUrl": "/uploads/image-1765949848538-286750338.png",
+    "createdAt": "2025-12-17T05:37:28.642Z"
+  },
+  {
+    "id": 7,
+    "title": "Blog 7",
+    "content": "jfvbyeb",
+    "category": "Technology",
+    "imageUrl": "/uploads/image-1765949890717-185812557.png",
+    "createdAt": "2025-12-17T05:38:10.765Z"
+  },
+  {
+    "id": 8,
+    "title": "Blog 8",
+    "content": "wcf",
+    "category": "Technology",
+    "imageUrl": "/uploads/image-1765950862600-691400749.png",
+    "createdAt": "2025-12-17T05:54:22.670Z"
+  }
+]
